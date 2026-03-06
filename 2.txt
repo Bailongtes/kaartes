@@ -1,0 +1,6 @@
+{
+  "build_info": {
+    "build_timestamp": "2026-02-26T21:27:03Z",
+    "commit_hash": "d6c98625",
+    "version": ""
+  },
